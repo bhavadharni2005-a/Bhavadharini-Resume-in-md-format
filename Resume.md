@@ -1,10 +1,10 @@
 # Bhavadharini A
 **Computer Science Undergraduate | Passionate about Web Technologies**
 
-📧 Email: bhavadharini005@gmail.com  
-📞 Mobile: +91 9600299427  
-🔗 GitHub: Bhavadharini  
-🔗 LinkedIn: Bhavadharini  
+Email: bhavadharini005@gmail.com  
+Mobile: +91 9600299427  
+GitHub: Bhavadharini  
+LinkedIn: Bhavadharini  
 
 ---
 
